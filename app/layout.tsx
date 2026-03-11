@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "NS-3 Lab | EE597 Wireless Networks",
   description:
-    "Interactive platform for Lab 1: NS-3 Simulator — EE597 Wireless Networks, USC Spring 2025",
+    "Interactive platform for Lab 1: NS-3 Simulator — EE597 Wireless Networks, USC Spring 2026",
 };
 
 export default function RootLayout({

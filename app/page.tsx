@@ -78,6 +78,9 @@ export default function Home() {
           {/* Footer */}
           <footer className="border-t border-card-border/40 pt-8 pb-12 text-center">
             <p className="text-sm text-foreground/70">
+              Prepared by Faezeh Dehghan Tarzjani
+            </p>
+            <p className="text-sm text-foreground/70">
               EE597 Wireless Networks — USC Spring 2026
             </p>
             <p className="mt-1 text-xs text-foreground/50">

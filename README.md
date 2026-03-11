@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# NS-3 Lab Platform
+
+Interactive web platform for **Lab 1: NS-3 Simulator** — EE597 Wireless Networks, USC Spring 2026.
+
+**Live demo:** [ns3-lab-platform.vercel.app](https://ns3-lab-platform.vercel.app)
+
+## Features
+
+- Step-by-step introduction to the NS-3 network simulator
+- IEEE 802.11 DCF overview with key concepts
+- Two guided examples: UDP Echo and Wireless simulations
+- Instructions for building and running NS-3 scripts
+- Common commands reference
+- Lab experiment with multiple case configurations
+
+## Tech Stack
+
+- **Next.js 16** with React 19 and TypeScript
+- **Tailwind CSS** for styling
+- **Framer Motion** for animations
+- **React Syntax Highlighter** for code blocks
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Deployment
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Deployed on [Vercel](https://vercel.com). Pushes to `main` trigger automatic production deployments.
 
-## Learn More
+## Author
 
-To learn more about Next.js, take a look at the following resources:
+Prepared by **Faezeh Dehghan Tarzjani**
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Course: EE597 Wireless Networks, USC Spring 2026
+Instructor: Prof. Bhaskar Krishnamachari
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## License
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE.md).

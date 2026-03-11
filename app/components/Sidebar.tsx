@@ -113,7 +113,7 @@ export default function Sidebar({ activeSection }: SidebarProps) {
 
         {/* Footer */}
         <div className="border-t border-card-border/60 px-6 py-4">
-          <p className="text-sm text-foreground/70">USC Spring 2025</p>
+          <p className="text-sm text-foreground/70">USC Spring 2026</p>
         </div>
       </aside>
     </>
